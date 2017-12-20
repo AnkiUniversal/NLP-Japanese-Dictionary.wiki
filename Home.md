@@ -1,1 +1,1 @@
-Welcome to the NLP-Japanese-Dictionary wiki!
+[Users' FAQ](https://github.com/AnkiUniversal/NLP-Japanese-Dictionary/wiki/Users'-FAQ): For application users, please take a look at this page first before asking any questions.
