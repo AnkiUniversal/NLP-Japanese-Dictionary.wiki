@@ -25,11 +25,6 @@ It's best to explain this by using example sentences such as "娘の生まれは
 Sometimes all readings in the definition of a word are totally different with its reading shown in Katakana. In this case, the Katakana reading might be wrong and you should use the readings in the definition or check with other sources. This is totally normal as Japanese is a highly contextual language. In addition, the app uses many algorithms to guess the correct meaning of a word in a sentence. Thus, sometimes results return from these algorithms can conflict with each other.
 
 
-## **Does stroke order count?**
-
-Though stroke order does affect handwriting recognition results, normally, the app can handle common mistakes pretty well.
-
-
 ## **How to improve OCR results?**
 
 Please try to capture more text, as this provides OCR engine more patterns to work on. For example, instead of capturing one or two words, please try to capture the whole sentence.
